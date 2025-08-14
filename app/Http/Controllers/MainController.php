@@ -10,6 +10,16 @@ class MainController extends Controller
     {
         return view('main', ['value' => $value]);
 
-        // return view('main')->('value', $value);)
+        // return view('main')->('value', $value);
+    }
+
+    public function page2($value)
+    {
+        return view('page2', ['value' => $value]);
+    }
+    
+    public function page3($value)
+    {
+        return view('page3', ['value' => $value]);
     }
 }
