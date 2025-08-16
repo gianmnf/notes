@@ -67,7 +67,8 @@ class AuthController extends Controller
             ]
         ]);
 
-        echo 'Login efetuado com sucesso!';
+        // redirect to home
+        return redirect()->to('/');
     }
 
     public function logout() {
